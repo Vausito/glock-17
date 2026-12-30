@@ -1,0 +1,28 @@
+Glock 17 - license
+Copyright (c) 2026 Vausito. All rights reserved.
+
+The source code is here so that you can read it and check what the mod does.
+It is not open source.
+
+You may:
+  * download, install and use Glock 17 for free, for yourself;
+  * read the code, and change your own copy for yourself;
+  * record, stream and post videos and pictures of it, monetized or not;
+  * link to the mod's official pages.
+
+Without the author's written permission, you may not:
+  * upload, mirror or share Glock 17, whole or in part, changed or not;
+  * use its code, its models, its textures or its texts in another mod or
+    project;
+  * sell it, put it behind a paywall, or add it to a mod pack.
+
+To ask for permission, open an issue on the mod's GitHub page.
+
+THIS MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGE OR LOSS ARISING FROM ITS USE.
+YOU USE IT AT YOUR OWN RISK.
+
+This license covers only what the author made: the scripts, the store preview
+plugin (glock17_store.asi), and the models and textures Vausito drew. The parts
+made by others keep their own licenses: see THIRD-PARTY.txt and CREDITS.txt.
+It grants no rights over GTA VI or any Rockstar Games / Take-Two material.

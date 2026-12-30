@@ -1,0 +1,41 @@
+CREDITS
+=======
+
+GLOCK 17 MODEL
+  "Glock 17 Gen 5" by AisuruArmy
+  https://sketchfab.com/3d-models/glock-17-gen-5-51edcfacee184a92a9a89674cdb33e18
+  Licence: Sketchfab Standard (Free Standard), https://sketchfab.com/licenses
+  Changes: reduced, turned to fit the game, slide / trigger / frame split,
+  hidden cartridges removed, four 1024 px texture sets combined into one
+  2048 px atlas. The author is also named in the file's metadata.
+
+ACCESSORIES (Sketchfab, all CC Attribution 4.0, taken 2026-12-30, resized,
+recoloured and cut to fit)
+  - Rugged Obsidian 9mm Suppressor, eNse7en:
+    https://sketchfab.com/3d-models/3668af4111b7418dbf16dcc0285b69a7
+  - Surefire X300U-B Flashlight, eNse7en:
+    https://sketchfab.com/3d-models/5268684501b34088a77599dc3d78cb31
+  - Silencerco Osprey Suppressor, Socksthecat:
+    https://sketchfab.com/3d-models/9616f6013c204a49a9d90758f8e83faf
+  - low-poly Muzzle Device Set, D_U (DU1701):
+    https://sketchfab.com/3d-models/07f62ec5ca604446848d1a0238b11f1d
+  - Trijicon RMR, 417000:
+    https://sketchfab.com/3d-models/6aaefa669d9d4e65890f6d9f18abf0f3
+  - HOLOSUN HE-509T-RD, 417000:
+    https://sketchfab.com/3d-models/1550177d41e547289c29feb5169a9c6f
+  - Swampfox KRAKEN, 417000:
+    https://sketchfab.com/3d-models/30c8bf664d6c4daa82ad8d9018bf6946
+  - Olight PL-2 light of "G17 Gen 5 Handgun + Olight - NSW Police Force",
+    8sianDude: https://sketchfab.com/3d-models/0200c248eba14385ad2bee8d4dc4e586
+  - Vortex Viper Red Dot, epavlenko:
+    https://sketchfab.com/3d-models/004ff239467941ca9eb83eb6f75b5ac3
+
+EVERYTHING ELSE
+  Scripts, the store preview plugin (glock17_store.asi), the long magazines,
+  the magwells, the long barrel, the cover plate, the tall iron sights, the
+  plain tints, the red trigger and the icon were made for this mod.
+
+PAINT JOBS
+  Some paint jobs are the game's own Klose K17 skins, applied to the Glock;
+  the others (plain tints, red trigger, some parts of the unique K17s) are
+  our own colours.

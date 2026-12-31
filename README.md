@@ -6,6 +6,8 @@ GTA VI single-player mod (VISE), for game v1.0.2.1.
 
 **Download:** see [Releases](../../releases) (`Glock-17-1.0.0.zip`, with checksums).
 
+![Lucia with the Glock 17](screenshots/lucia-rooftop.jpg)
+
 ![The full kit: suppressor, light, long magazine and tall sights](screenshots/full-kit.jpg)
 
 Turns the game's Klose K17 into a black Glock 17 Gen 5: name, icon and 3D model.

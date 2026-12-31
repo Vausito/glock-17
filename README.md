@@ -6,6 +6,8 @@ GTA VI single-player mod (VISE), for game v1.0.2.1.
 
 **Download:** see [Releases](../../releases) (`Glock-17-1.0.0.zip`, with checksums).
 
+**Showcase video:** [Glock 17 showcase on YouTube](https://youtu.be/ZsUfa6f955Q)
+
 ![Lucia with the Glock 17](screenshots/lucia-rooftop.jpg)
 
 ![The full kit: suppressor, light, long magazine and tall sights](screenshots/full-kit.jpg)

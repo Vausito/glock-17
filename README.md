@@ -117,6 +117,7 @@ The K17 comes back with its own look. Nothing in your saves is lost.
   * Accessories: nine models from Sketchfab, CC BY 4.0 (eNse7en, Socksthecat,
     D_U, 417000, 8sianDude, epavlenko).
   * Scripts, preview plugin, extra parts and plain tints: made for this mod.
+  * Screenshots and showcase video: codechrisb.
 
 Authors and links: see [THIRD-PARTY.txt](THIRD-PARTY.txt) and
 [CREDITS.txt](CREDITS.txt). Please keep those files with the mod if you share

@@ -87,6 +87,18 @@ By hand:
 4. Start the game. The model files are read when the game starts: after any
    change, start the game again.
 
+## If the gun is white
+
+The model loads but keeps no texture: the textures were not applied. Check
+that `plugins/vise-textures.asi` is enabled (not in `plugins/.disabled`) and
+that `mods/textures/glock17` is there, then start the game again. On a runner
+installed outside the game folder (VODKA), the texture plugin can also miss
+the game's texture pools: set the environment variable `VISE_GAME_DIR` to the
+game folder that contains `data/ttdb` (in cmd:
+`setx VISE_GAME_DIR "C:\Games\Grand Theft Auto VI\game"`), then start the
+game again. The log (`vise.log`) says it: "NOT changing this pool: cannot
+open the pool".
+
 ## Uninstall
 
 Close the game, run Install.cmd, pick your install and choose [R]emove. Or
